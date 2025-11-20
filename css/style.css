@@ -1,0 +1,196 @@
+:root {
+  --bg: #0b1220;
+  --card: #0f1722;
+  --accent: #ef5350;
+  --muted: #a8b3c1;
+  --paper: #0b1228;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Segoe UI, Roboto, Arial, sans-serif
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #071022 0%, #071427 60%);
+  color: #e6eef8
+}
+
+.container {
+  max-width: 1100px;
+  margin: 32px auto;
+  padding: 20px
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 700
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 0.95rem
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600
+}
+
+.btn:hover {
+  opacity: 0.95
+}
+
+.pokemon-table {
+  width: 100%;
+  border-collapse: collapse
+}
+
+.cell {
+  padding: 12px
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.5)
+}
+
+.card img {
+  width: 96px;
+  height: 96px;
+  image-rendering: pixelated
+}
+
+.name-link {
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none
+}
+
+.name-link:hover {
+  text-decoration: underline;
+  color: var(--accent)
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem
+}
+
+.stats {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap
+}
+
+.stat {
+  background: #081222;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: var(--muted)
+}
+
+.evol-list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px
+}
+
+.evol-card {
+  background: linear-gradient(180deg, #0f1a2b, #06101a);
+  padding: 12px;
+  border-radius: 8px;
+  width: 200px;
+  text-align: center
+}
+
+.evol-card img {
+  width: 120px;
+  height: 120px
+}
+
+.center {
+  text-align: center
+}
+
+.loader {
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 8px;
+  color: var(--muted)
+}
+
+/* Estilos para la lista completa de pokémones */
+.full-list-container {
+  max-height: calc(100vh - 140px);
+  overflow-y: auto;
+  padding: 8px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), rgba(255, 255, 255, 0.005));
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.4)
+}
+
+.list-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.02)
+}
+
+.list-item img {
+  width: 56px;
+  height: 56px
+}
+
+.list-item .name {
+  font-weight: 700
+}
+
+.footer {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 0.9rem
+}
+
+@media(max-width:640px) {
+  .card img {
+    width: 72px;
+    height: 72px
+  }
+
+  .evol-card {
+    width: 140px
+  }
+
+  .container {
+    padding: 12px
+  }
+}

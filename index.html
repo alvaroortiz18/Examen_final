@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pokémon - Página Principal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <div class="title">Pokémon Aleatorio</div>
+        <div class="subtitle">Se muestran 6 pokémones aleatorios. Haz clic en el nombre para ver su evolución.</div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="static/all.html">Ver todos los Pokémon</a>
+      </div>
+    </div>
+
+    <div id="main-content">
+      <div id="loader" class="loader">Cargando pokémones…</div>
+      <table id="pokemon-table" class="pokemon-table" aria-live="polite"></table>
+    </div>
+
+
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>
